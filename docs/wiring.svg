@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="Microsoft YaHei, SimHei, Arial, sans-serif">
+  <rect width="1000" height="560" fill="#f7f9fb"/>
+
+  <text x="500" y="34" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2d3d">51 电子秤接线图（LCD1602 直插版）</text>
+  <text x="500" y="56" font-size="13" text-anchor="middle" fill="#5b6b7c">只有 HX711 一侧需要 4 根杜邦线；LCD1602 直接插在开发板 16 针排母上</text>
+
+  <!-- 开发板 -->
+  <rect x="380" y="80" width="260" height="420" rx="10" fill="#2e7d32" stroke="#1b5e20" stroke-width="2"/>
+  <text x="510" y="106" font-size="16" font-weight="bold" text-anchor="middle" fill="#ffffff">带路狼 C 型 51 学习板</text>
+  <text x="510" y="126" font-size="12" text-anchor="middle" fill="#c8e6c9">STC89C52RC / 12MHz / 板载 CH340</text>
+
+  <!-- LCD 插座区域 -->
+  <rect x="396" y="146" width="228" height="86" rx="6" fill="#1b5e20" stroke="#a5d6a7" stroke-dasharray="6 4"/>
+  <text x="510" y="168" font-size="13" text-anchor="middle" fill="#ffffff">LCD1602 16 针排母（屏直插）</text>
+  <text x="510" y="188" font-size="11" text-anchor="middle" fill="#c8e6c9">D0-D7 → P2.0-P2.7</text>
+  <text x="510" y="205" font-size="11" text-anchor="middle" fill="#c8e6c9">E → P0.5　RW → P0.6　RS → P0.7</text>
+  <text x="510" y="222" font-size="11" text-anchor="middle" fill="#a5d6a7">本程序用 4 位模式：只用 D4-D7</text>
+
+  <!-- 引脚标注 -->
+  <circle cx="640" cy="300" r="5" fill="#ffeb3b"/>
+  <text x="628" y="294" font-size="12" text-anchor="end" fill="#ffffff">P3.7 (DT)</text>
+
+  <circle cx="640" cy="340" r="5" fill="#ffeb3b"/>
+  <text x="628" y="334" font-size="12" text-anchor="end" fill="#ffffff">P3.2 (SCK)</text>
+
+  <circle cx="640" cy="390" r="5" fill="#ffeb3b"/>
+  <text x="628" y="384" font-size="12" text-anchor="end" fill="#ffffff">5V</text>
+
+  <circle cx="640" cy="430" r="5" fill="#ffeb3b"/>
+  <text x="628" y="424" font-size="12" text-anchor="end" fill="#ffffff">GND</text>
+
+  <!-- LCD 模块 -->
+  <rect x="60" y="150" width="230" height="110" rx="8" fill="#1565c0" stroke="#0d47a1" stroke-width="2"/>
+  <text x="175" y="176" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">LCD1602A</text>
+  <text x="175" y="197" font-size="12" text-anchor="middle" fill="#bbdefb">16 针并行版</text>
+  <text x="175" y="216" font-size="12" text-anchor="middle" fill="#bbdefb">第一行：W:  12.3 g</text>
+  <text x="175" y="236" font-size="12" text-anchor="middle" fill="#bbdefb">第二行：T: 0.0g READY</text>
+
+  <!-- 直插箭头 -->
+  <path d="M292 205 H378" stroke="#ffb300" stroke-width="7" stroke-linecap="round"/>
+  <path d="M386 205 l-14 -7 v14 z" fill="#ffb300"/>
+  <text x="335" y="192" font-size="12" text-anchor="middle" fill="#e65100">直插</text>
+  <text x="335" y="232" font-size="12" text-anchor="middle" fill="#e65100">0 根线</text>
+
+  <!-- HX711 -->
+  <rect x="742" y="150" width="210" height="200" rx="8" fill="#4a148c" stroke="#311b92" stroke-width="2"/>
+  <text x="847" y="176" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">HX711 (HW-031)</text>
+  <text x="847" y="198" font-size="11" text-anchor="middle" fill="#e1bee7">4 针：GND / DT / SCK / VCC</text>
+  <text x="847" y="216" font-size="11" text-anchor="middle" fill="#e1bee7">6 焊盘：E+ E− A− A+ B− B+</text>
+
+  <circle cx="742" cy="252" r="5" fill="#ffeb3b"/>
+  <text x="756" y="256" font-size="12" fill="#ffffff">GND</text>
+  <circle cx="742" cy="290" r="5" fill="#ffeb3b"/>
+  <text x="756" y="294" font-size="12" fill="#ffffff">DT</text>
+  <circle cx="742" cy="328" r="5" fill="#ffeb3b"/>
+  <text x="756" y="332" font-size="12" fill="#ffffff">SCK</text>
+
+  <!-- 线：板 <-> HX711 -->
+  <path d="M645 300 C 690 300, 700 290, 738 290" stroke="#43a047" stroke-width="3" fill="none"/>
+  <text x="690" y="282" font-size="11" text-anchor="middle" fill="#2e7d32">DT</text>
+
+  <path d="M645 340 C 690 340, 700 328, 738 328" stroke="#1e88e5" stroke-width="3" fill="none"/>
+  <text x="690" y="322" font-size="11" text-anchor="middle" fill="#1565c0">SCK</text>
+
+  <path d="M645 390 C 690 390, 700 360, 738 340" stroke="#e53935" stroke-width="3" fill="none"/>
+  <text x="700" y="372" font-size="11" text-anchor="middle" fill="#c62828">VCC 5V</text>
+
+  <path d="M645 430 C 700 430, 706 300, 738 252" stroke="#546e7a" stroke-width="3" fill="none"/>
+  <text x="716" y="424" font-size="11" text-anchor="middle" fill="#37474f">GND</text>
+
+  <!-- 传感器 -->
+  <rect x="742" y="400" width="210" height="100" rx="8" fill="#455a64" stroke="#263238" stroke-width="2"/>
+  <text x="847" y="428" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">称重传感器</text>
+  <text x="847" y="450" font-size="11" text-anchor="middle" fill="#cfd8dc">4 线：红 黑 绿 白</text>
+  <text x="847" y="470" font-size="11" text-anchor="middle" fill="#cfd8dc">红→E+  黑→E−</text>
+  <text x="847" y="487" font-size="11" text-anchor="middle" fill="#cfd8dc">绿→A+  白→A−</text>
+
+  <!-- 传感器 <-> HX711 -->
+  <path d="M772 400 V350" stroke="#e53935" stroke-width="3"/>
+  <text x="772" y="378" font-size="10" text-anchor="middle" fill="#c62828">红</text>
+
+  <path d="M817 400 V350" stroke="#212121" stroke-width="3"/>
+  <text x="817" y="378" font-size="10" text-anchor="middle" fill="#212121">黑</text>
+
+  <path d="M862 400 V350" stroke="#43a047" stroke-width="3"/>
+  <text x="862" y="378" font-size="10" text-anchor="middle" fill="#2e7d32">绿</text>
+
+  <path d="M907 400 V350" stroke="#bdbdbd" stroke-width="3"/>
+  <text x="907" y="378" font-size="10" text-anchor="middle" fill="#616161">白</text>
+
+  <text x="840" y="342" font-size="10" text-anchor="middle" fill="#6a1b9a">焊盘顺序：E+ E− A− A+</text>
+
+  <!-- 提示 -->
+  <rect x="60" y="300" width="300" height="200" rx="8" fill="#fff8e1" stroke="#ffb300"/>
+  <text x="76" y="326" font-size="14" font-weight="bold" fill="#e65100">不要碰的三处</text>
+  <text x="76" y="352" font-size="12" fill="#5d4037">· 不要按 K6（和 SCK 共用 P3.2）</text>
+  <text x="76" y="376" font-size="12" fill="#5d4037">· 不要插红外接收头（P3.2）</text>
+  <text x="76" y="400" font-size="12" fill="#5d4037">· 不要插 DS18B20（P3.7）</text>
+  <text x="76" y="430" font-size="13" font-weight="bold" fill="#e65100">可以用的按键</text>
+  <text x="76" y="452" font-size="12" fill="#5d4037">K3 = 去皮 / 记零点（P3.5）</text>
+  <text x="76" y="474" font-size="12" fill="#5d4037">K4 = 标定 / 记跨度（P3.4）</text>
+  <text x="76" y="496" font-size="12" fill="#5d4037">K5 = 调试 / 取消（P3.3）</text>
+
+  <!-- 图例 -->
+  <rect x="380" y="470" width="260" height="46" rx="6" fill="#ffffff" stroke="#cfd8dc"/>
+  <line x1="396" y1="486" x2="426" y2="486" stroke="#43a047" stroke-width="3"/>
+  <text x="432" y="490" font-size="11" fill="#37474f">DT</text>
+  <line x1="470" y1="486" x2="500" y2="486" stroke="#1e88e5" stroke-width="3"/>
+  <text x="506" y="490" font-size="11" fill="#37474f">SCK</text>
+  <line x1="546" y1="486" x2="576" y2="486" stroke="#e53935" stroke-width="3"/>
+  <text x="582" y="490" font-size="11" fill="#37474f">5V</text>
+  <line x1="396" y1="504" x2="426" y2="504" stroke="#546e7a" stroke-width="3"/>
+  <text x="432" y="508" font-size="11" fill="#37474f">GND</text>
+  <text x="470" y="508" font-size="11" fill="#6b7c8d">HX711 共 4 根线到开发板</text>
+</svg>

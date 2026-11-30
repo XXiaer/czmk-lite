@@ -1,0 +1,14 @@
+# SDCC 中间产物
+src/*.asm
+src/*.lst
+src/*.rel
+src/*.rst
+src/*.sym
+src/*.map
+src/*.mem
+src/*.lk
+src/*.ihx
+build/out/*
+!build/out/scale.hex
+build/build.log
+releases/
